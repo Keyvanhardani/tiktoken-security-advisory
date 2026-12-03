@@ -24,7 +24,7 @@ Technische Details werden bewusst zurückgehalten, bis die Koordination abgeschl
 
 For legitimate security coordination inquiries, please use the contact form or public address listed at:
 
-https://keyvan.ai
+https://hardani.de/kontakt/
 
 ---
 
